@@ -1,0 +1,101 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    /* Floating WhatsApp button */
+.whatsapp-float {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 9999;
+
+  width: 56px;
+  height: 56px;
+
+  background: #25D366;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  animation: whatsapp-bounce 2.8s infinite ease-in-out;
+}
+
+.whatsapp-float img {
+  width: 28px;
+  height: 28px;
+}
+
+/* Slow & smooth bounce */
+@keyframes whatsapp-bounce {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+/* Optional hover effect (desktop) */
+.whatsapp-float:hover {
+  animation-play-state: paused;
+  transform: scale(1.08);
+}
+
+
+
+/* Badge */
+.whatsapp-badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+
+  background: #ff3b30;
+  color: #fff;
+
+  font-size: 11px;
+  font-weight: bold;
+
+  width: 18px;
+  height: 18px;
+
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 0 0 2px #25D366;
+}
+
+@media (min-width: 1024px) {
+  .whatsapp-float {
+    bottom: 28px;
+    right: 28px;
+  }
+}
+</style>
+
+</head>
+<body>
+
+    <!-- Floating WhatsApp Button -->
+<a href="https://wa.me/+2507925345?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20TsappCart."
+   target="_blank"
+   class="whatsapp-float"
+   aria-label="Chat on WhatsApp">
+
+  <!-- Badge -->
+  <span class="whatsapp-badge">1</span>
+
+  <img src="./icons/icon8.png" alt="WhatsApp">
+</a>
+
+</body>
+</html>
+
+
+
